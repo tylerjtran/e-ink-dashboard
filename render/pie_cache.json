@@ -1,9 +1,11 @@
 {
   "pies": [
-    "Salted catskills maple pie",
-    "Local chicken pot pie",
-    "Cozy apple-cran crumble"
+    "Local brown butter blueberry",
+    "Diner-style chocolate-peanut butter",
+    "Local chicken pot pie (frozen)",
+    "Local shepherd's pie (frozen)",
+    "Local potato-leek quiche"
   ],
-  "confirmed_week_start": "2026-12-01T15:00:00-05:00",
-  "last_attempt_at": "2026-12-01T15:05:34.962601-05:00"
+  "confirmed_week_start": "2026-12-08T15:00:00-05:00",
+  "last_attempt_at": "2026-12-08T15:00:53.971945-05:00"
 }
