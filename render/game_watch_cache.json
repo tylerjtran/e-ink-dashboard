@@ -11,12 +11,12 @@
   },
   "sixers": {
     "date": "2026-12-14",
-    "status": "@ Magic in progress, 3rd quarter",
-    "has_game_today": true
+    "status": "vs Mavericks December 17 at 7:00pm",
+    "has_game_today": false
   },
   "flyers": {
     "date": "2026-12-14",
-    "status": "vs Panthers in progress, 2nd period",
+    "status": "vs Panthers in progress, 1st period",
     "has_game_today": true
   }
 }
