@@ -1,22 +1,22 @@
 {
   "phillies": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "status": null,
     "has_game_today": false
   },
   "eagles": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "status": "vs Texans December 24 at 8:15pm",
     "has_game_today": false
   },
   "sixers": {
-    "date": "2026-12-19",
-    "status": "@ Hornets December 21 at 7:00pm",
+    "date": "2026-12-20",
+    "status": "@ Hornets tomorrow at 7:00pm",
     "has_game_today": false
   },
   "flyers": {
-    "date": "2026-12-19",
-    "status": "@ Bruins tomorrow at 1:00pm",
-    "has_game_today": false
+    "date": "2026-12-20",
+    "status": "@ Bruins today at 1:00pm",
+    "has_game_today": true
   }
 }
