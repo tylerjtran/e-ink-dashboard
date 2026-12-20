@@ -16,7 +16,7 @@
   },
   "flyers": {
     "date": "2026-12-20",
-    "status": "@ Bruins in progress, 3rd period",
-    "has_game_today": true
+    "status": "vs Blue Jackets tomorrow at 7:00pm",
+    "has_game_today": false
   }
 }
