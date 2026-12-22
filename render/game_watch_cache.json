@@ -11,12 +11,12 @@
   },
   "sixers": {
     "date": "2026-12-21",
-    "status": "@ Hornets in progress, 3rd quarter",
-    "has_game_today": true
+    "status": "vs Rockets December 23 at 7:30pm",
+    "has_game_today": false
   },
   "flyers": {
     "date": "2026-12-21",
-    "status": "vs Blue Jackets in progress, 2nd period",
-    "has_game_today": true
+    "status": "@ Blackhawks December 27 at 3:00pm",
+    "has_game_today": false
   }
 }
