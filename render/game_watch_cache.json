@@ -11,12 +11,12 @@
   },
   "sixers": {
     "date": "2026-12-29",
-    "status": "@ Kings today at 10:00pm",
+    "status": "@ Kings in progress, 2nd quarter",
     "has_game_today": true
   },
   "flyers": {
     "date": "2026-12-29",
-    "status": "@ Kraken today at 9:40pm",
+    "status": "@ Kraken in progress, 2nd period",
     "has_game_today": true
   }
 }
