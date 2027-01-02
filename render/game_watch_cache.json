@@ -1,22 +1,22 @@
 {
   "phillies": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "status": null,
     "has_game_today": false
   },
   "eagles": {
-    "date": "2027-01-01",
-    "status": "@ 49ers January 3 at 4:25pm",
+    "date": "2027-01-02",
+    "status": "@ 49ers tomorrow at 4:25pm",
     "has_game_today": false
   },
   "sixers": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "status": "vs Hawks January 4 at 7:00pm",
     "has_game_today": false
   },
   "flyers": {
-    "date": "2027-01-01",
-    "status": "@ Ducks January 3 at 8:00pm",
+    "date": "2027-01-02",
+    "status": "@ Ducks tomorrow at 8:00pm",
     "has_game_today": false
   }
 }
